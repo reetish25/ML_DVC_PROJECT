@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python train.py
+    deps:
+    - path: diabetes.csv
+      hash: md5
+      md5: 2fef5f3fd179b50c71a85a8f6b7d6e93
+      size: 23875
+    - path: train.py
+      hash: md5
+      md5: 5f4fc4cf068016ac3eda029ffa97ce93
+      size: 552
+    outs:
+    - path: model.pkl
+      hash: md5
+      md5: 1026c8733b71a0509cf7548d8bf247da
+      size: 1709465
